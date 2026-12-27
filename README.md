@@ -255,6 +255,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3870-count-commas-in-range](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Enumeration
@@ -335,6 +336,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3477-fruits-into-baskets-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -395,6 +397,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
