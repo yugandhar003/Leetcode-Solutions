@@ -392,6 +392,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3110-score-of-a-string](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3110-score-of-a-string/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
+| [3330-find-the-original-typed-string-i](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
