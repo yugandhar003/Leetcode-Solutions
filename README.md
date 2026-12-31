@@ -130,6 +130,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2553-separate-the-digits-in-an-array](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
+| [2594-minimum-time-to-repair-cars](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2594-minimum-time-to-repair-cars/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2678-number-of-senior-citizens/) | Easy |
@@ -566,6 +567,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2540-minimum-common-value/) | Easy |
+| [2594-minimum-time-to-repair-cars](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/2594-minimum-time-to-repair-cars/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
