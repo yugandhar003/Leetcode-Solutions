@@ -273,6 +273,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3871-count-commas-in-range-ii](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3894-traffic-signal-color](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3895-count-digit-appearances/) | Medium |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -609,6 +610,7 @@ Python solutions to LeetCode problems for practicing DSA and problem solving.
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3745-maximize-expression-of-three-elements](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/alayugandhar-maker/Leetcode-Solutions/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
